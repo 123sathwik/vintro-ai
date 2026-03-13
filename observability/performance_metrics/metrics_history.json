@@ -1,0 +1,116 @@
+{
+    "GPT-4o-General": {
+        "total_requests": 15,
+        "total_accuracy": 13.200000000000001,
+        "total_tokens": 464,
+        "total_latency": 81.14467096328735,
+        "hallucinations_count": 2,
+        "history": [
+            {
+                "timestamp": "2026-03-13T03:56:09.429027",
+                "accuracy": 0.8500000000000001,
+                "tokens": 24,
+                "latency": 35.99417448043823,
+                "hallucination": false
+            },
+            {
+                "timestamp": "2026-03-13T03:56:25.459968",
+                "accuracy": 0.8500000000000001,
+                "tokens": 24,
+                "latency": 0.6152379512786865,
+                "hallucination": false
+            },
+            {
+                "timestamp": "2026-03-13T03:56:36.875962",
+                "accuracy": 0.8500000000000001,
+                "tokens": 24,
+                "latency": 0.660297155380249,
+                "hallucination": false
+            },
+            {
+                "timestamp": "2026-03-13T03:56:46.905429",
+                "accuracy": 0.8500000000000001,
+                "tokens": 24,
+                "latency": 0.6440091133117676,
+                "hallucination": false
+            },
+            {
+                "timestamp": "2026-03-13T05:16:44.126969",
+                "accuracy": 0.925,
+                "tokens": 15,
+                "latency": 6.54063606262207,
+                "hallucination": false
+            },
+            {
+                "timestamp": "2026-03-13T05:21:02.401304",
+                "accuracy": 0.8500000000000001,
+                "tokens": 14,
+                "latency": 3.9177868366241455,
+                "hallucination": false
+            },
+            {
+                "timestamp": "2026-03-13T05:23:44.616252",
+                "accuracy": 0.8500000000000001,
+                "tokens": 18,
+                "latency": 11.360159397125244,
+                "hallucination": true
+            },
+            {
+                "timestamp": "2026-03-13T05:26:19.796401",
+                "accuracy": 0.925,
+                "tokens": 15,
+                "latency": 2.992710828781128,
+                "hallucination": false
+            },
+            {
+                "timestamp": "2026-03-13T05:32:39.753348",
+                "accuracy": 0.925,
+                "tokens": 15,
+                "latency": 2.137416362762451,
+                "hallucination": false
+            },
+            {
+                "timestamp": "2026-03-13T05:36:08.142126",
+                "accuracy": 0.925,
+                "tokens": 17,
+                "latency": 2.1617400646209717,
+                "hallucination": false
+            },
+            {
+                "timestamp": "2026-03-13T05:44:32.483194",
+                "accuracy": 0.925,
+                "tokens": 16,
+                "latency": 4.736799478530884,
+                "hallucination": false
+            },
+            {
+                "timestamp": "2026-03-13T05:48:15.916268",
+                "accuracy": 0.8500000000000001,
+                "tokens": 41,
+                "latency": 3.336894989013672,
+                "hallucination": true
+            },
+            {
+                "timestamp": "2026-03-13T05:49:19.999826",
+                "accuracy": 0.925,
+                "tokens": 41,
+                "latency": 3.4793639183044434,
+                "hallucination": false
+            },
+            {
+                "timestamp": "2026-03-13T05:56:34.579845",
+                "accuracy": 0.8500000000000001,
+                "tokens": 88,
+                "latency": 1.581510305404663,
+                "hallucination": false
+            },
+            {
+                "timestamp": "2026-03-13T05:56:38.500278",
+                "accuracy": 0.8500000000000001,
+                "tokens": 88,
+                "latency": 0.9859340190887451,
+                "hallucination": false
+            }
+        ]
+    }
+}

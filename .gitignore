@@ -1,0 +1,48 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+
+# Environment variables
+.env
+
+# Database files
+*.db
+*.sqlite
+
+# Logs
+*.log
+
+# Model caches
+.huggingface/
+.cache/
+models/
+
+# Vector databases
+vintro_memory_db/
+vintro_db/
+vintro_long_term_db/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+tmp/
+temp/
+
+# Streamlit cache
+.streamlit/
+
+# Testing artifacts
+coverage/
+pytest_cache/

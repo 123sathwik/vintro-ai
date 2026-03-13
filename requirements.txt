@@ -1,0 +1,28 @@
+# Vintro AI System Dependencies
+# LLM Orchestration & RAG Pipelines
+langchain
+openai
+tiktoken
+
+# Vector Database
+chromadb
+
+# API Server
+fastapi
+uvicorn
+pydantic
+
+# PDF Ingestion
+pypdf
+
+# Embeddings & Machine Learning
+sentence-transformers
+torch
+transformers
+scikit-learn
+numpy
+
+# Utilities
+python-dotenv
+sqlalchemy
+ddgs

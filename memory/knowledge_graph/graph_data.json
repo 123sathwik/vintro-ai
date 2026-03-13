@@ -1,0 +1,135 @@
+{
+    "nodes": {
+        "Summary": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 2
+        },
+        "latest": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 4
+        },
+        "developments": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 4
+        },
+        "OpenAI": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 4
+        },
+        "released": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 4
+        },
+        "improvements": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 4
+        },
+        "NVIDIA": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 4
+        },
+        "announced": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 4
+        },
+        "next-gen": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 4
+        },
+        "Google": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 4
+        },
+        "DeepMind": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 4
+        },
+        "introduced": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 4
+        },
+        "Gemini": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 4
+        },
+        "updates": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 4
+        },
+        "startups": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 4
+        },
+        "raised": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 4
+        },
+        "billions": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 4
+        },
+        "funding": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 4
+        },
+        "development": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 4
+        },
+        "accelerating": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 4
+        },
+        "rapidly": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 4
+        },
+        "across": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 4
+        },
+        "research": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 4
+        },
+        "industry": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 4
+        },
+        "Explanation": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 2
+        },
+        "Points": {
+            "type": "Concept",
+            "metadata": {},
+            "mentions": 2
+        }
+    },
+    "edges": []
+}
